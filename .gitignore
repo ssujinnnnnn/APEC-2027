@@ -1,0 +1,4 @@
+# local working data (large waveform files stay on this PC)
+scope/data/
+results/
+__pycache__/
